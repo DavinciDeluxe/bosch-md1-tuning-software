@@ -12,7 +12,7 @@
     "https://www.davincideluxe.it/bosch-md1-tuning-software",
     "https://www.aesoftech.eu/bosch-md1-tuning-software"
   ],
-  "matched_variants_count": 151,
+  "matched_variants_count": 152,
   "brands": {
     "PEUGEOT": [
       "MD1",
@@ -104,15 +104,15 @@
       "MD1CP001",
       "MD1CS006"
     ],
+    "MAXUS": [
+      "MD1"
+    ],
     "FIAT": [
       "MD1CS006",
       "MD1CS069"
     ],
     "LANCIA": [
       "MD1CS069"
-    ],
-    "FOLRD TOURNEO": [
-      "MD1CS005"
     ],
     "FORD": [
       "MD1",
@@ -129,6 +129,9 @@
     "KIA": [
       "MD1CS012"
     ],
+    "GENESIS": [
+      "MD1CS012"
+    ],
     "INFINITI": [
       "MD1CS005",
       "MD1CS006",
@@ -137,12 +140,12 @@
     "JAC": [
       "MD1CS089"
     ],
-    "JMC": [
-      "MD1CS089"
-    ],
     "JAGUAR": [
       "MD1CP007",
       "MD1CS007"
+    ],
+    "JMC": [
+      "MD1CS089"
     ],
     "LAND ROVER": [
       "MD1CP007",
